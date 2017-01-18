@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Tutorial]]
-* [[Reading images]]
+* [[Loading images]]
 * [[Writing images]]
 * [[Image transformations]]
 * [[Image filters]]
