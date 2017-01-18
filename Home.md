@@ -1,5 +1,3 @@
-# pixl wiki 
-
 * [[Home]]
 * [[Tutorial]]
 * [[Reading images]]
