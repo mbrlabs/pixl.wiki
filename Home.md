@@ -1,1 +1,8 @@
-Welcome to the pixl wiki!
+# pixl wiki 
+
+* [[Home]]
+* [[Tutorial]]
+* [[Reading images]]
+* [[Writing images]]
+* [[Image transformations]]
+* [[Image filters]]
