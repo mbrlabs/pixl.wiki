@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Building from source]]
 * [[C++ Api]]
   * [[Tutorial]]
   * [[Loading images]]
